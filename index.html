@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#10181b"><title>ASHLINE — играть</title>
+<style>
+*{box-sizing:border-box}html,body{margin:0;width:100%;height:100%;background:#10181b;color:#e2e2d7;font:16px/1.45 Arial,sans-serif}canvas{display:block;width:100%;height:100%;outline:0}#status{position:fixed;inset:0;display:grid;align-items:center;padding:clamp(20px,8vw,140px);background:linear-gradient(90deg,#10181bf7,#10181be3 32%,#10181b60),url(view.webp) center/cover}#status[hidden]{display:none}article{max-width:550px}h1{font-size:clamp(60px,10vw,138px);line-height:1;letter-spacing:-.06em;margin:0 0 22px}p{margin:9px 0}progress{width:min(100%,390px);height:8px;accent-color:#a9c9bd;margin:18px 0 0}.small{font-size:.82rem;color:#c0c9c4}a{color:#bfdad0;text-underline-offset:.2em}button{background:#a9c9bd;border:0;padding:10px 18px;cursor:pointer}
+</style></head><body>
+<canvas id="canvas" tabindex="0" aria-label="Игровое поле Ashline"></canvas>
+<section id="status"><article><h1>ASHLINE</h1><p>Командный FPS 6 на 6 · Railyard и Foundry District</p>
+<progress id="progress" max="100" value="0"></progress><p id="message" role="status">Загрузка игры…</p>
+<p class="small">Выбери Play, класс и режим, затем Deploy. WASD — движение, мышь — обзор, ЛКМ — огонь, Esc — меню.</p>
+<p><a href="onepager.html" target="_blank" rel="noopener">О проекте</a> · <a href="CREDITS.txt" target="_blank" rel="noopener">Авторы ресурсов</a></p>
+<button hidden id="retry" onclick="location.reload()">Повторить загрузку</button></article></section>
+<button id="capture" hidden style="position:fixed;top:12%;left:50%;transform:translateX(-50%);font:600 14px Arial;border-radius:3px">Нажми, чтобы включить обзор мышью</button>
+<script src="index.js"></script><script src="boot.js"></script></body></html>

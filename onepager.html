@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Ashline — командный шутер 6 × 6 на промышленной окраине. Режимы, игровой цикл и план выпуска.">
+<title>Ashline — об игре</title>
+<style>
+  * { box-sizing: border-box }
+  html { background: #e2e3da; color: #172b29 }
+  body { font: 16px/1.5 system-ui, sans-serif; max-width: 820px; margin: 0 auto; padding: 34px 44px 38px; background: #f8f7ee }
+  header { display: flex; align-items: center; justify-content: space-between; gap: 1em; border-bottom: 2px solid #284940; padding-bottom: 12px }
+  header span { font-size: .85rem; font-weight: 700 }
+  a { color: #174b43; text-underline-offset: .18em }
+  .play { display: inline-block; font-weight: 700 }
+  h1 { margin: 26px 0 5px; font: 900 clamp(56px, 10vw, 100px)/.95 Arial, sans-serif; letter-spacing: -.075em }
+  .lede { margin: 14px 0 20px; font-size: clamp(19px,3.5vw,24px); line-height: 1.33; max-width: 35em }
+  section { border-top: 1px solid #a6b0a0; padding: 15px 0 }
+  h2 { font: 730 1.05rem/1.28 system-ui,sans-serif; margin: 0 0 6px; color: #284940 }
+  p { margin: 0 }
+  .modes { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; margin-top: 11px }
+  .modes strong { display:block; margin-bottom: 2px }
+  footer { font-size: .82rem; color: #3d4944; border-top: 1px solid #a6b0a0; padding-top: 12px }
+  @media(max-width:600px) { body {padding: 20px} .modes {grid-template-columns: 1fr; gap: 9px} }
+  @page { size: A4; margin: 15mm }
+  @media print { html,body {background: white; color: black} body {max-width:none; padding:0; font-size:10.5pt} h1{font-size:56pt} .lede{font-size:15pt} section {break-inside: avoid; padding:10px 0} .modes {grid-template-columns: 1fr 1fr} .play {display:none} header,footer{font-size:9pt} }
+</style>
+</head>
+<body>
+<header><span>Командный FPS · ПК · Godot 4</span><a class="play" href="./index.html">Открыть игру ↗</a></header>
+<main>
+  <h1>ASHLINE</h1>
+  <p class="lede">Матч 6 на 6 у железнодорожной станции. Пока твоя команда держит два поста, противник уже отбирает третий. Остаться у флага или вернуться за потерянной точкой?</p>
+  <section>
+    <h2>Как проходит матч</h2>
+    <p>Выбери класс и вступи в матч между Aegis и Ember. Свободные места в командах занимают боты. Во дворах Railyard короткие переходы ведут к центральной улице и грузовому складу. В меню паузы можно выбрать класс для следующего возрождения и попробовать другой маршрут.</p>
+    <div class="modes">
+      <p><strong>Domination</strong>Три флага приносят команде очки каждые четыре секунды. Вдвоём флаг переходит быстрее, а присутствие соперника в зоне останавливает захват.</p>
+      <p><strong>Team Deathmatch</strong>Каждое устранение идёт в командный счёт. Серия удачных действий за одну жизнь открывает поддержку, которой можно воспользоваться в нужный момент.</p>
+    </div>
+  </section>
+  <section>
+    <h2>Зачем возвращаться</h2>
+    <p>Один и тот же двор играет по-разному со снайперской винтовкой и дробовиком. Три слота класса позволяют сохранить разные наборы оружия и способностей. На экране результатов видны вклад в матч и опыт для следующего звания. Сложность ботов можно повысить, когда маршруты станут знакомы.</p>
+  </section>
+  <section>
+    <h2>Для кого и за что платить</h2>
+    <p>Для любителей коротких командных FPS, которые хотят начать полноценный матч в одиночку. Коммерческая гипотеза — платная PC-версия в Steam и бесплатное демо с ботами. Интерес к покупке можно проверить по добавлениям в желаемое после демо, а интерес к самой игре — по доле игроков, которые сами начинают следующий матч.</p>
+  </section>
+  <section>
+    <h2>План выпуска · шесть месяцев</h2>
+    <p><strong>1-й месяц.</strong> Плейтесты, время до первого матча и частота кадров. <strong>2–3-й.</strong> Доработка Railyard и Foundry District, навигации ботов и баланса классов. <strong>4-й.</strong> Проверка прогрессии, управления и звука. <strong>5-й.</strong> Публичное демо в Steam и сбор отзывов. <strong>6-й.</strong> Исправления по итогам демо и подготовка релизной сборки.</p>
+  </section>
+</main>
+<footer>Прототип на основе Godot-версии Ashline. При подготовке веб-издания использован OpenAI Codex. <a href="CREDITS.txt">Авторы ресурсов и лицензии</a></footer>
+</body>
+</html>
